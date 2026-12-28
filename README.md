@@ -1,4 +1,4 @@
-Manual Event Registration Is Inefficient
+# Manual Event Registration Is Inefficient
 
 About the Project
 This mini project is a web-based event registration page designed to replace manual, paper-based registration.
